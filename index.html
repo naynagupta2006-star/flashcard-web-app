@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flashcard Quiz App</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>📚 Flashcard Quiz App</h1>
+    <button onclick="toggleDarkMode()">🌙 Toggle Dark Mode</button>
+
+    <!-- Flashcard Section -->
+    <div class="card-container">
+        <div class="card" id="card">
+            <div class="front" id="question"></div>
+            <div class="back" id="answer"></div>
+        </div>
+    </div>
+
+    <!-- Buttons -->
+    <div class="buttons">
+        <button onclick="flipCard()">Show Answer</button>
+        <button onclick="prevCard()">Previous</button>
+        <button onclick="nextCard()">Next</button>
+        <button onclick="deleteCard()" class="danger">Delete</button>
+    </div>
+
+    <hr>
+
+    <!-- Add/Edit Section -->
+    <h2>Add / Edit Flashcard</h2>
+    <input type="text" id="newQuestion" placeholder="Enter Question">
+    <input type="text" id="newAnswer" placeholder="Enter Answer">
+    <br>
+    <button onclick="addOrUpdateCard()">Save Card</button>
+</div>
+
+<script src="index.js"></script>
+
+</body>
+</html>
